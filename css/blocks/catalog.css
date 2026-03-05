@@ -1,0 +1,51 @@
+.catalog {
+    padding-top: 80px;
+    padding-bottom: 95px;
+}
+
+h2 {
+    margin: 0 auto;
+    margin-bottom: 60px;
+}
+
+.catalog_btns_wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 1145px;
+    margin: 0 auto;
+    margin-bottom: 61px;
+}
+
+.catalog_btn button {
+    display: block;
+    height: 65px;
+    border: 2px solid #CFA55B;
+    border-radius: 5px;
+    text-align: center;
+    padding-left: 38px;
+    padding-right: 38px;
+    background: none;
+}
+
+.catalog_btn button:hover {
+    filter: drop-shadow(20px 10px 40px rgba(28, 23, 8, 0.8));
+}
+
+.slider_btn_3 button {
+    border: none;
+    background: #CFA55B;
+    box-shadow: 0px 4px 20px rgba(207, 165, 91, 0.5);
+    border-radius: 5px;
+}
+
+.catalog_btn a {
+    line-height: 58px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #CFA55B;
+}
+
+.slider_btn_3 a {
+    color: #fff;
+}
